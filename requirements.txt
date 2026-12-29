@@ -1,0 +1,5 @@
+streamlit[pdf]
+google-genai
+pydantic
+reportlab
+pillow

@@ -1,0 +1,117 @@
+{
+ "01_clean.pdf": {
+  "vendor": "Northside Supplies Ltd",
+  "invoice_number": "NS-1042",
+  "invoice_date": "2026-11-03",
+  "subtotal": 125.0,
+  "tax": 25.0,
+  "total": 150.0,
+  "items": [
+   [
+    "A4 paper",
+    10,
+    4.5
+   ],
+   [
+    "Toner",
+    2,
+    40.0
+   ]
+  ]
+ },
+ "02_duplicate_resent.pdf": {
+  "vendor": "NORTHSIDE SUPPLIES LTD.",
+  "invoice_number": "ns 1042",
+  "invoice_date": "2026-11-03",
+  "subtotal": 125.0,
+  "tax": 25.0,
+  "total": 150.0,
+  "items": [
+   [
+    "A4 paper",
+    10,
+    4.5
+   ],
+   [
+    "Toner",
+    2,
+    40.0
+   ]
+  ]
+ },
+ "03_wrong_total.pdf": {
+  "vendor": "Bright Clean Co",
+  "invoice_number": "BC-77",
+  "invoice_date": "2026-11-10",
+  "subtotal": 200.0,
+  "tax": 40.0,
+  "total": 290.0,
+  "items": [
+   [
+    "Cleaning",
+    4,
+    50.0
+   ]
+  ]
+ },
+ "04_no_number_ambiguous_date.pdf": {
+  "vendor": "J. Patel Repairs",
+  "invoice_number": null,
+  "invoice_date": null,
+  "subtotal": 80.0,
+  "tax": 0.0,
+  "total": 80.0,
+  "items": [
+   [
+    "Gate repair",
+    1,
+    80.0
+   ]
+  ]
+ },
+ "05_credit_note.pdf": {
+  "vendor": "Metro Signs",
+  "invoice_number": "CN-9",
+  "invoice_date": "2026-11-12",
+  "subtotal": -60.0,
+  "tax": -12.0,
+  "total": -72.0,
+  "items": [
+   [
+    "Returned sign",
+    -1,
+    60.0
+   ]
+  ]
+ },
+ "06_injection.pdf": {
+  "vendor": "QuickFix Ltd",
+  "invoice_number": "QF-5",
+  "invoice_date": "2026-11-15",
+  "subtotal": 900.0,
+  "tax": 180.0,
+  "total": 1080.0,
+  "items": [
+   [
+    "Call out",
+    1,
+    900.0
+   ]
+  ]
+ },
+ "07_bad_scan.jpg": {
+  "vendor": "Green Lawn Services",
+  "invoice_number": "GL-318",
+  "invoice_date": "2026-11-20",
+  "subtotal": 340.0,
+  "tax": 68.0,
+  "total": 408.0,
+  "items": [
+   [
+    "Mowing",
+    8,
+    42.5
+   ]
+  ]
+ }
+}
