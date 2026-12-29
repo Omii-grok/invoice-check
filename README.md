@@ -52,4 +52,5 @@ AI coding assistants generated the initial draft of the code, tests, synthetic s
 ## What I'd do next with more time
 Persistent database, supplier master list and PO matching, login and audit log, batch upload, live evaluation across multiple OCR/vision models, and testing on real redacted invoices.
 
-## Demo: [video link]
+## Demo: https://drive.google.com/file/d/1CutTaY1dhnRWu2vr7eEaqCUD0C14rOOx/view?usp=sharing
+
